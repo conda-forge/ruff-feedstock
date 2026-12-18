@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.17.7"
+  version: "0.17.8"
 
 recipe:
   name: ruff-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/astral-sh/ruff/archive/refs/tags/${{ version }}.tar.gz
-  sha256: ae77a6d547743f00b3ce034dac81b6ba0cbf5382abd77e99d2f9e326936f30d0
+  sha256: 53c5da87b7e8741be2d75889d4ad9481518e2877194fec9454d6f50446fe6965
   patches:
     # let `ruff.find_ruff_bin()` find the executable in `%PREFIX%\Library\bin`
     - find-ruff-conda-windows.patch
